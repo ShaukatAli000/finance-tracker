@@ -1,0 +1,34 @@
+.stats-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px var(--shadow);
+    border-left: 4px solid;
+}
+
+.stats-card.balance {
+    border-left-color: var(--primary-color);
+}
+
+.stats-card.income {
+    border-left-color: var(--success);
+}
+
+.stats-card.expense {
+    border-left-color: var(--danger);
+}
+
+.stats-title {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stats-amount {
+    color: var(--text-dark);
+    font-size: 2rem;
+    font-weight: 700;
+}

@@ -1,0 +1,17 @@
+.chart-container {
+    padding: 20px;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chart-empty {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-light);
+}
+
+.chart-empty p {
+    font-size: 1rem;
+}
